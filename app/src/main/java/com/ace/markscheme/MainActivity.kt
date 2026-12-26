@@ -256,6 +256,15 @@ fun SettingsScreen(store: Store, ctx: android.content.Context, refresh: () -> Un
             Spacer(Modifier.width(8.dp))
             MsButton("+", primary = false) { store.dailyGoal = (store.dailyGoal + 1).coerceAtMost(100); store.save(); refresh() }
         }
+        SectionTitle("Smart AI (online)")
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            MsText("Smart AI answers", modifier = Modifier.weight(1f), size = 14f)
+            androidx.compose.material3.Switch(checked = store.aiOnline, onCheckedChange = { store.aiOnline = it; store.save(); refresh() })
+        }
+        MsText("Adds a real online examiner AI to the tutor, the AI quiz, explanations and the \"why did I lose marks\" feedback. Free limit: one question every 45 s, 100 a day. When it is off, offline, or the limit is hit, the offline tutor answers instead.", size = 12f, color = Dim)
+        val aiLeft = SmartAi.remainingToday(ctx)
+        val aiCd = SmartAi.cooldownLeft(ctx)
+        MsText("Smart AI today: $aiLeft of ${SmartAi.DAILY_LIMIT} left" + (if (aiCd > 0) " • next question in ${aiCd}s" else " • ready now"), size = 12f, color = if (aiCd > 0) Amber else Dim)
         SectionTitle("Backup")
         MsButton("Export backup text") {
             backupText = store.exportBackup()

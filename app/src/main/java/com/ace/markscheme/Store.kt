@@ -24,6 +24,7 @@ class Store(val ctx: Context) {
     var reminderHour: Int = 18
     var reminderMinute: Int = 0
     var soundRead: Boolean = true
+    var aiOnline: Boolean = true
 
     init {
         load()
@@ -40,6 +41,7 @@ class Store(val ctx: Context) {
         reminderHour = prefs.getInt("reminderHour", 18)
         reminderMinute = prefs.getInt("reminderMinute", 0)
         soundRead = prefs.getBoolean("soundRead", true)
+        aiOnline = prefs.getBoolean("aiOnline", true)
         val f = dataFile
         if (!f.exists()) {
             seedBuiltin()
@@ -143,6 +145,7 @@ class Store(val ctx: Context) {
             .putInt("reminderHour", reminderHour)
             .putInt("reminderMinute", reminderMinute)
             .putBoolean("soundRead", soundRead)
+            .putBoolean("aiOnline", aiOnline)
             .apply()
     }
 
@@ -258,6 +261,7 @@ class Store(val ctx: Context) {
         root.put("mocks", ma)
         root.put("dailyGoal", dailyGoal)
         root.put("fontSize", fontSize)
+        root.put("aiOnline", aiOnline)
         return root.toString(1)
     }
 
@@ -280,6 +284,7 @@ class Store(val ctx: Context) {
             }.toMutableList()
             dailyGoal = root.optInt("dailyGoal", dailyGoal)
             fontSize = root.optDouble("fontSize", fontSize.toDouble()).toFloat()
+            aiOnline = root.optBoolean("aiOnline", aiOnline)
             save()
             true
         } catch (e: Exception) { false }

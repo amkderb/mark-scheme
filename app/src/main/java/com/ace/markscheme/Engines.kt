@@ -436,6 +436,50 @@ object Tutor {
 
     fun allTopics(): List<String> = docs.map { it.topic }.distinct()
     fun allQuestions(): List<Question> = allQuestions
+
+    /** Whole bank: questions in the classified set that match the query best */
+    fun topQuestions(query: String, limit: Int = 4): List<Question> {
+        if (allQuestions.isEmpty()) return emptyList()
+        val qStems = Text.stems(query)
+        if (qStems.isEmpty()) return emptyList()
+        return allQuestions.map { q -> q to Text.stems(q.text).count { qStems.contains(it) } }
+            .filter { it.second >= 2 }
+            .sortedByDescending { it.second }
+            .take(limit)
+            .map { it.first }
+    }
+
+    /** Retrieval context for the online smart AI: best classified question, mark points and source passages. */
+    fun contextFor(query: String, maxChars: Int = 8000): String {
+        val sb = StringBuilder()
+        val bq = bestQuestion(query)
+        if (bq != null) {
+            sb.append("Classified question (").append(bq.topic).append(", ").append(bq.marks).append(" marks): ")
+                .append(bq.text).append("\n")
+            if (bq.model.isNotBlank()) sb.append("Worked answer: ").append(bq.model).append("\n")
+            if (bq.points.isNotEmpty()) sb.append("Mark scheme points: ")
+                .append(bq.points.joinToString("; ") { it.text + " (" + it.marks + ")" }).append("\n")
+            sb.append("\n")
+        }
+        val hits = search(query, 3)
+        for (h in hits) {
+            sb.append("Source passage (").append(h.topic).append(" - ").append(h.lessonTitle).append("):\n")
+                .append(h.snippet).append("\n\n")
+        }
+        val extra = topQuestions(query, 4)
+        for (q in extra) {
+            if (bq != null && q.id == bq.id) continue
+            sb.append("Related classified question (").append(q.topic).append(", ").append(q.marks).append(" marks): ")
+                .append(q.text).append("\n")
+        }
+        return sb.toString().trim().let { if (it.length > maxChars) it.substring(0, maxChars) else it }
+    }
+
+    /** The lesson notes for a topic, for explaining a question. */
+    fun lessonTextFor(topic: String, maxChars: Int = 4000): String {
+        val out = docs.filter { it.topic.equals(topic, true) }.joinToString("\n\n") { it.text.take(1800) }
+        return out.let { if (it.length > maxChars) it.substring(0, maxChars) else it }
+    }
 }
 
 // ------------------------- EXAM-STYLE QUESTION GENERATOR -------------------------

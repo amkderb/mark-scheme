@@ -22,12 +22,14 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 // ------------------------------ TUTOR ------------------------------
@@ -36,24 +38,73 @@ import kotlin.math.roundToInt
 fun TutorScreen(store: Store, ctx: Context, refresh: () -> Unit) {
     var query by remember { mutableStateOf("") }
     var answer by remember { mutableStateOf("") }
-    var busy by remember { mutableStateOf(false) }
+    var answerFromAi by remember { mutableStateOf(false) }
+    var thinking by remember { mutableStateOf(false) }
+    var aiError by remember { mutableStateOf("") }
+    var simplerBusy by remember { mutableStateOf(false) }
     var topic by remember { mutableStateOf("") }
     var quiz by remember { mutableStateOf<List<Question>>(emptyList()) }
+    var quizBusy by remember { mutableStateOf(false) }
+    var quizFromAi by remember { mutableStateOf(false) }
     var showAnswers by remember { mutableStateOf(false) }
+    var cd by remember { mutableStateOf(SmartAi.cooldownLeft(ctx)) }
+    var remaining by remember { mutableStateOf(SmartAi.remainingToday(ctx)) }
+    val scope = rememberCoroutineScope()
     val topics = store.topicNames()
     val col = rememberScrollState()
+    LaunchedEffect(Unit) {
+        while (true) {
+            cd = SmartAi.cooldownLeft(ctx)
+            remaining = SmartAi.remainingToday(ctx)
+            delay(1000)
+        }
+    }
     Column(modifier = Modifier.fillMaxSize().verticalScroll(col)) {
         TopBar("AI Tutor")
-        MsText("Offline tutor over your sources: physics classified and anything you imported. No account, no cloud.", size = 12f, color = Dim)
+        MsText("Tutor over your sources: physics classified and anything you imported. Smart AI (online) adds a real examiner answer when it is on; when it is off or the free limit is hit, the offline tutor answers instead.", size = 12f, color = Dim)
+        Spacer(Modifier.height(8.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            MsChip(if (store.aiOnline) "Smart AI: on" else "Smart AI: off", selected = store.aiOnline) {
+                store.aiOnline = !store.aiOnline
+                store.save()
+                refresh()
+            }
+            Spacer(Modifier.width(8.dp))
+            if (store.aiOnline) {
+                MsText(
+                    if (cd > 0) "next question in ${cd}s • $remaining left today" else "ready now • $remaining left today",
+                    size = 11f, color = if (cd > 0) Amber else Dim
+                )
+            }
+        }
         Spacer(Modifier.height(8.dp))
         MsField(query, { query = it }, "Ask anything, e.g. what is half-life?")
         Spacer(Modifier.height(6.dp))
         Row(modifier = Modifier.fillMaxWidth()) {
-            MsButton("Ask", modifier = Modifier.weight(1f)) {
-                if (query.isNotBlank()) {
-                    busy = true
-                    answer = Tutor.ask(query)
-                    busy = false
+            MsButton(if (thinking) "Thinking..." else "Ask", modifier = Modifier.weight(1f)) {
+                if (query.isNotBlank() && !thinking) {
+                    aiError = ""
+                    if (store.aiOnline) {
+                        thinking = true
+                        val q = query
+                        scope.launch {
+                            val r = SmartAi.ask(ctx, q)
+                            thinking = false
+                            if (r.ok) {
+                                answer = r.text
+                                answerFromAi = true
+                            } else {
+                                answer = Tutor.ask(q)
+                                answerFromAi = false
+                                aiError = SmartAi.describeError(r)
+                            }
+                            cd = SmartAi.cooldownLeft(ctx)
+                            remaining = SmartAi.remainingToday(ctx)
+                        }
+                    } else {
+                        answer = Tutor.ask(query)
+                        answerFromAi = false
+                    }
                 }
             }
             Spacer(Modifier.width(6.dp))
@@ -61,11 +112,19 @@ fun TutorScreen(store: Store, ctx: Context, refresh: () -> Unit) {
                 store.askPally(ctx, "Mark Scheme tutor question: $query")
             }
         }
+        if (thinking) {
+            Spacer(Modifier.height(8.dp))
+            MsCard(accent = Blue) { MsText("Smart AI is thinking about your question...", size = 13f, color = Blue) }
+        }
+        if (aiError.isNotEmpty()) {
+            Spacer(Modifier.height(6.dp))
+            MsText(aiError, size = 12f, color = Amber)
+        }
         if (answer.isNotEmpty()) {
             Spacer(Modifier.height(8.dp))
             MsCard(accent = Green) {
                 Column {
-                    MsText("Answer", size = 12f, color = Green)
+                    MsText(if (answerFromAi) "Smart AI answer" else "Answer (offline tutor)", size = 12f, color = Green)
                     Spacer(Modifier.height(4.dp))
                     MsText(answer, size = 14f, color = Ink)
                     Spacer(Modifier.height(6.dp))
@@ -75,7 +134,32 @@ fun TutorScreen(store: Store, ctx: Context, refresh: () -> Unit) {
                             sp.speak(answer)
                         }
                         Spacer(Modifier.width(6.dp))
-                        MsButton("Clear", primary = false) { answer = ""; query = "" }
+                        MsButton(if (simplerBusy) "Simplifying..." else "Explain simpler", primary = false) {
+                            if (!simplerBusy) {
+                                if (!store.aiOnline) {
+                                    aiError = "Smart AI is off. Turn it on above or in Settings."
+                                } else {
+                                    aiError = ""
+                                    simplerBusy = true
+                                    val baseQ = query
+                                    val prev = answer
+                                    scope.launch {
+                                        val r = SmartAi.explainSimpler(ctx, baseQ, prev)
+                                        simplerBusy = false
+                                        if (r.ok) {
+                                            answer = r.text
+                                            answerFromAi = true
+                                        } else {
+                                            aiError = SmartAi.describeError(r)
+                                        }
+                                        cd = SmartAi.cooldownLeft(ctx)
+                                        remaining = SmartAi.remainingToday(ctx)
+                                    }
+                                }
+                            }
+                        }
+                        Spacer(Modifier.width(6.dp))
+                        MsButton("Clear", primary = false) { answer = ""; query = ""; aiError = "" }
                     }
                 }
             }
@@ -97,19 +181,50 @@ fun TutorScreen(store: Store, ctx: Context, refresh: () -> Unit) {
         Row {
             MsButton("5 questions") {
                 quiz = Tutor.questionsFor(topic, 5)
+                quizFromAi = false
                 showAnswers = false
             }
             Spacer(Modifier.width(6.dp))
             MsButton("Exam-style", primary = false) {
                 val t = topic.ifBlank { topics.firstOrNull() ?: "Physics" }
                 quiz = QuestionGen.generateSet(t, 3)
+                quizFromAi = false
                 showAnswers = false
+            }
+        }
+        Spacer(Modifier.height(6.dp))
+        MsButton(if (quizBusy) "Smart AI is writing..." else "Smart AI quiz (3 new questions)", primary = false) {
+            if (!quizBusy) {
+                if (!store.aiOnline) {
+                    aiError = "Smart AI is off. Turn it on above or in Settings."
+                } else {
+                    aiError = ""
+                    quizBusy = true
+                    val t = topic
+                    scope.launch {
+                        val r = SmartAi.quiz(ctx, t, 3)
+                        quizBusy = false
+                        if (r.ok) {
+                            quiz = r.questions
+                            quizFromAi = true
+                            showAnswers = false
+                            r.questions.forEach { store.ensureCardsForQuestion(it) }
+                        } else {
+                            quiz = Tutor.questionsFor(t, 3)
+                            quizFromAi = false
+                            showAnswers = false
+                            aiError = SmartAi.describeError(AiReply(false, "", r.error, r.waitSec))
+                        }
+                        cd = SmartAi.cooldownLeft(ctx)
+                        remaining = SmartAi.remainingToday(ctx)
+                    }
+                }
             }
         }
         if (quiz.isNotEmpty()) {
             Spacer(Modifier.height(6.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
-                MsText("${quiz.size} questions ready", size = 12f, color = Dim, modifier = Modifier.weight(1f))
+                MsText("${quiz.size} questions ready" + if (quizFromAi) " • written by Smart AI" else "", size = 12f, color = Dim, modifier = Modifier.weight(1f))
                 MsButton(if (showAnswers) "Hide answers" else "Show answers", primary = false) { showAnswers = !showAnswers }
             }
             quiz.forEachIndexed { i, q ->
@@ -167,6 +282,13 @@ fun QuestionAnswerBox(store: Store, ctx: Context, q: Question, refresh: () -> Un
     var typed by remember(q.id) { mutableStateOf("") }
     var selected by remember(q.id) { mutableStateOf("") }
     var result by remember(q.id) { mutableStateOf<GradeResult?>(null) }
+    var aiBusy by remember(q.id) { mutableStateOf(false) }
+    var aiText by remember(q.id) { mutableStateOf("") }
+    var aiErr by remember(q.id) { mutableStateOf("") }
+    var whyBusy by remember(q.id) { mutableStateOf(false) }
+    var whyText by remember(q.id) { mutableStateOf("") }
+    var whyErr by remember(q.id) { mutableStateOf("") }
+    val scope = rememberCoroutineScope()
     Column {
         MsText(q.topic + " • " + q.marks + " mark" + (if (q.marks == 1) "" else "s") + (if (q.isExamStyle) " • exam-style" else ""), size = 11f, color = Amber)
         Spacer(Modifier.height(3.dp))
@@ -227,6 +349,71 @@ fun QuestionAnswerBox(store: Store, ctx: Context, q: Question, refresh: () -> Un
                     MsText(q.model, size = 13f, color = Ink)
                     Spacer(Modifier.height(4.dp))
                     MsText(r.feedback, size = 12f, color = Dim)
+                }
+            }
+        }
+        Spacer(Modifier.height(8.dp))
+        MsButton(if (aiBusy) "AI explaining..." else "AI explain", primary = false) {
+            if (!aiBusy) {
+                if (!store.aiOnline) {
+                    aiErr = "Smart AI is off. Turn it on in Settings."
+                } else {
+                    aiErr = ""
+                    aiBusy = true
+                    scope.launch {
+                        val r = SmartAi.explainQuestion(ctx, q)
+                        aiBusy = false
+                        if (r.ok) aiText = r.text else aiErr = SmartAi.describeError(r)
+                    }
+                }
+            }
+        }
+        if (aiErr.isNotEmpty()) {
+            Spacer(Modifier.height(4.dp))
+            MsText(aiErr, size = 12f, color = Amber)
+        }
+        if (aiText.isNotEmpty()) {
+            Spacer(Modifier.height(6.dp))
+            MsCard(accent = Blue) {
+                Column {
+                    MsText("AI explanation", size = 12f, color = Blue)
+                    Spacer(Modifier.height(3.dp))
+                    MsText(aiText, size = 13f, color = Ink)
+                }
+            }
+        }
+        val graded = result
+        if (graded != null) {
+            Spacer(Modifier.height(8.dp))
+            MsCard(accent = Blue) {
+                Column {
+                    MsText("Smart AI examiner", size = 12f, color = Blue)
+                    Spacer(Modifier.height(4.dp))
+                    if (whyText.isNotEmpty()) {
+                        MsText(whyText, size = 13f, color = Ink)
+                    } else if (whyBusy) {
+                        MsText("Smart AI is reading your answer against the mark scheme...", size = 12f, color = Dim)
+                    } else {
+                        MsButton("AI: why did I lose marks?", primary = false) {
+                            if (!store.aiOnline) {
+                                whyErr = "Smart AI is off. Turn it on in Settings."
+                            } else {
+                                whyErr = ""
+                                whyBusy = true
+                                val studentAns = if (typed.isNotBlank()) typed else if (selected.isNotBlank()) "Option $selected" else ""
+                                val r = graded!!
+                                scope.launch {
+                                    val ar = SmartAi.feedback(ctx, q, studentAns, r)
+                                    whyBusy = false
+                                    if (ar.ok) whyText = ar.text else whyErr = SmartAi.describeError(ar)
+                                }
+                            }
+                        }
+                    }
+                    if (whyErr.isNotEmpty()) {
+                        Spacer(Modifier.height(4.dp))
+                        MsText(whyErr, size = 12f, color = Amber)
+                    }
                 }
             }
         }
