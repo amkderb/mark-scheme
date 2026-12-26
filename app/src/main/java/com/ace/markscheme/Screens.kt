@@ -271,7 +271,7 @@ fun makeUnitPdf(ctx: Context, t: Topic, message: (String) -> Unit) {
 fun LessonScreen(store: Store, ctx: Context, src: SourceDoc, lesson: Lesson, refresh: () -> Unit, onBack: () -> Unit) {
     val speaker = remember { Speaker(ctx) }
     var message by remember { mutableStateOf("") }
-    var lastPdf by remember { mutableStateOf<Pair<String, Uri?>>(null) }
+    var lastPdf by remember { mutableStateOf<Pair<String, Uri?>?>(null) }
     val col = rememberScrollState()
     Column(modifier = Modifier.fillMaxSize().verticalScroll(col)) {
         Row(verticalAlignment = Alignment.CenterVertically) {

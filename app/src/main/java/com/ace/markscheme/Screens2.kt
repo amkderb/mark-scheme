@@ -163,7 +163,7 @@ fun PracticeScreen(store: Store, ctx: Context, refresh: () -> Unit) {
 }
 
 @Composable
-fun QuestionAnswerBox(store: Store, q: Question, onGraded: () -> Unit = {}) {
+fun QuestionAnswerBox(store: Store, ctx: Context, q: Question, refresh: () -> Unit, onGraded: () -> Unit = {}) {
     var typed by remember(q.id) { mutableStateOf("") }
     var selected by remember(q.id) { mutableStateOf("") }
     var result by remember(q.id) { mutableStateOf<GradeResult?>(null) }
@@ -266,7 +266,7 @@ fun GradePane(store: Store, refresh: () -> Unit) {
     }
     Spacer(Modifier.height(8.dp))
     q?.let { question ->
-        MsCard(accent = Edge) { QuestionAnswerBox(store, question) }
+        MsCard(accent = Edge) { QuestionAnswerBox(store, ctx, question, refresh) }
     } ?: MsText("Tap New question to start.", color = Dim)
 }
 
@@ -356,7 +356,7 @@ fun DrillPane(store: Store, refresh: () -> Unit) {
             val q = questions[qIndex]
             MsCard(accent = Edge) {
                 Column {
-                    QuestionAnswerBox(store, q) { }
+                    QuestionAnswerBox(store, ctx, q, refresh) { }
                     Spacer(Modifier.height(6.dp))
                     MsButton("Next question", primary = false) {
                         val recent = store.attempts.lastOrNull()

@@ -310,7 +310,7 @@ object Importers {
         blocks.forEachIndexed { i, b ->
             var qText = b
             var aText = ""
-            val ai = b.indexOf(Regex("(?m)^\\s*(A:|Answer|ج:|الإجابة)"))
+            val ai = Regex("(?m)^\\s*(A:|Answer|ج:|الإجابة)").find(b)?.range?.first ?: -1
             if (ai > 0) {
                 qText = b.substring(0, ai).replace(Regex("(?m)^\\s*(Q:|Question|س\\s*:|سؤال)\\s*"), "").trim()
                 aText = b.substring(ai).replace(Regex("(?m)^\\s*(A:|Answer|ج:|الإجابة)\\s*"), "").trim()

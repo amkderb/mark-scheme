@@ -156,7 +156,7 @@ class Store(val ctx: Context) {
 
     fun allLessons(): List<Pair<String, Lesson>> {
         val out = ArrayList<Pair<String, Lesson>>()
-        for (s in sources) for (t in s.topics) for (l in t.lessons) out.add(l to l)
+        for (s in sources) for (t in s.topics) for (l in t.lessons) out.add(l.id to l)
         return out
     }
 

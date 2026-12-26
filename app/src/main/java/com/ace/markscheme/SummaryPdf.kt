@@ -82,24 +82,24 @@ object SummaryPdf {
 
         var y = M + 18
         // header card
-        canvas.drawRect(M, M, W - M, M + 58, fill(card))
-        canvas.drawRect(M, M, M + 4, M + 58, fill(green))
+        canvas.drawRect(M, M, W.toFloat() - M, M + 58f, fill(card))
+        canvas.drawRect(M, M, M + 4f, M + 58f, fill(green))
         canvas.drawText(title, M + 14, M + 26, titleP)
         canvas.drawText(subtitle, M + 14, M + 46, subP)
         y = M + 78
 
         for (b in blocks) {
             // heading
-            val headLines = wrap(b.heading, headP, W - 2 * M - 20)
+            val headLines = wrap(b.heading, headP, W.toFloat() - 2 * M - 20f)
             val estHead = headLines.size * 18 + 26
-            if (y + estHead > H - 50) newPage()
-            canvas.drawRect(M, y, W - M, y + estHead, fill(card))
-            canvas.drawRect(M, y, M + 3, y + estHead, fill(gold))
+            if (y + estHead > H.toFloat() - 50f) newPage()
+            canvas.drawRect(M, y, W.toFloat() - M, y + estHead, fill(card))
+            canvas.drawRect(M, y, M + 3f, y + estHead, fill(gold))
             var hy = y + 20
             headLines.forEach { line ->
                 if (Text.isArabic(line)) {
                     val hp = paint(14f, gold, true)
-                    canvas.drawText(line, W - M - 10, hy, hp)
+                    canvas.drawText(line, W.toFloat() - M - 10f, hy, hp)
                 } else canvas.drawText(line, M + 12, hy, headP)
                 hy += 18
             }
@@ -111,27 +111,27 @@ object SummaryPdf {
                 val isAyah = line.startsWith("﴿") || line.startsWith("«") || line.contains("﴾") || line.startsWith("قال الله") || line.startsWith("قال رسول")
                 if (isAyah) {
                     val p = if (Text.isArabic(line)) arabicBody else boxP
-                    val wrapped = wrap(line, p, W - 2 * M - 24)
+                    val wrapped = wrap(line, p, W.toFloat() - 2 * M - 24f)
                     val bh = wrapped.size * 17 + 16
-                    if (y + bh > H - 50) newPage()
-                    canvas.drawRect(M, y, W - M, y + bh, fill(Color.parseColor("#10241A")))
-                    canvas.drawRect(M, y, W - M, y + 2, fill(green))
-                    canvas.drawRect(M, y + bh - 2, W - M, y + bh, fill(green))
+                    if (y + bh > H.toFloat() - 50f) newPage()
+                    canvas.drawRect(M, y, W.toFloat() - M, y + bh, fill(Color.parseColor("#10241A")))
+                    canvas.drawRect(M, y, W.toFloat() - M, y + 2f, fill(green))
+                    canvas.drawRect(M, y + bh - 2f, W.toFloat() - M, y + bh, fill(green))
                     var ay = y + 18
                     wrapped.forEach { wl ->
-                        if (Text.isArabic(wl)) canvas.drawText(wl, W - M - 12, ay, arabicBody)
+                        if (Text.isArabic(wl)) canvas.drawText(wl, W.toFloat() - M - 12f, ay, arabicBody)
                         else canvas.drawText(wl, M + 12, ay, boxP)
                         ay += 17
                     }
                     y += bh + 8
                 } else {
                     val p = if (Text.isArabic(line)) arabicBody else bodyP
-                    val wrapped = wrap(line, p, W - 2 * M - 10)
+                    val wrapped = wrap(line, p, W.toFloat() - 2 * M - 10f)
                     val lh = 16f
                     for (wl in wrapped) {
-                        if (y + lh > H - 46) { newPage(); y = M + 16 }
+                        if (y + lh > H.toFloat() - 46f) { newPage(); y = M + 16f }
                         if (Text.isArabic(wl)) {
-                            canvas.drawText(wl, W - M, y, arabicBody)
+                            canvas.drawText(wl, W.toFloat() - M, y, arabicBody)
                         } else {
                             // bullet dot
                             canvas.drawCircle(M + 4, y - 4, 2.2f, fill(green))
@@ -161,10 +161,12 @@ object SummaryPdf {
     }
 
     private fun drawFooter(canvas: Canvas, p: Paint, pageNo: Int) {
-        canvas.drawLine(M, H - 34, W - M, H - 34, fill(cardEdge))
-        canvas.drawText("Mark Scheme • $pageNo", M, H - 18, p)
+        val wf = W.toFloat()
+        val hf = H.toFloat()
+        canvas.drawLine(M, hf - 34f, wf - M, hf - 34f, fill(cardEdge))
+        canvas.drawText("Mark Scheme • $pageNo", M, hf - 18f, p)
         val rtl = "صفحة $pageNo"
-        canvas.drawText(rtl, W - M - 40, H - 18, p)
+        canvas.drawText(rtl, wf - M - 40f, hf - 18f, p)
     }
 
     private fun sanitize(s: String): String = s.replace(Regex("[^A-Za-z0-9\\u0600-\\u06FF]+"), "-").trim('-').take(40).ifEmpty { "Summary" }
