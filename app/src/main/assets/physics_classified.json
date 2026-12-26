@@ -1,0 +1,1498 @@
+{
+ "version": 1,
+ "book": "KIPLING EDEXCEL CLASSIFIED v2 - Physics (Edexcel IGCSE 4PH1)",
+ "topics": [
+  {
+   "id": "atomic",
+   "name": "Atomic Physics",
+   "lessons": [
+    {
+     "id": "atomic-radiation",
+     "title": "Atomic structure, isotopes and ionising radiation",
+     "text": "Atoms have a nucleus of protons and neutrons with electrons around it. The proton number (atomic number) is the number of protons and decides the element. The nucleon number (mass number) is protons plus neutrons. Isotopes are atoms of the same element with the same number of protons but a different number of neutrons. An unstable nucleus is one that is radioactive and decays by emitting radiation to become more stable. Ionising radiation comes as alpha (a helium nucleus, charge +2, stopped by paper), beta (a fast moving electron, charge -1, stopped by a few mm of aluminium), gamma (an electromagnetic wave, no charge, reduced by thick lead). Alpha is the most ionising and gamma the least; gamma is the most penetrating. In an electric field alpha and protons bend one way (towards the negative plate), beta the other way (towards the positive plate), gamma and neutrons are not deflected. When a nucleus emits an alpha particle its proton number falls by 2 and nucleon number by 4. When it emits a beta particle a neutron turns into a proton, the proton number rises by 1 and the nucleon number stays the same. Radiation harms living cells by ionising DNA and molecules, which can cause cancer or cell death. Risks are reduced by shielding, keeping distance, limiting exposure time and using tongs. A Geiger-Muller tube detects radiation. Background radiation comes from rocks, cosmic rays, food and radon gas. Corrected count rate = measured count rate minus background count rate. Half-life is the time taken for the activity (or count rate, or number of unstable nuclei) to fall to half its value. Activity is measured in becquerels (Bq). Carbon dating uses the half-life of carbon-14 (5700 years) to find the age of once-living material; a very short half-life like 15 hours cannot be used for rocks. Iodine-131 (beta emitter, short half-life) is used to treat thyroid cancer because it is absorbed by the thyroid and decays quickly. Beta particles are used to measure the thickness of foil because they pass through partly and the count changes with thickness; alpha would not pass through at all and gamma would barely notice the foil.\n\nWorked questions and answers:\n- Carbon-14 is a radioactive isotope of carbon with symbol 14 6 C. (a)(i) The number of nucleons in a carbon-14 nucleus is\n  Answer: 14. The nucleon number (top number) is 14.\n- (a)(ii) The number of neutrons in a carbon-14 nucleus is\n  Answer: 8. Neutrons = nucleon number - proton number = 14 - 6 = 8.\n- (b) When carbon-14 decays it emits a beta particle. What is a beta particle?\n  Answer: A beta particle is a fast-moving electron.\n- (c) Carbon-14 has a half-life of 5700 years. A sample of cloth contains 6.0 g of carbon-14. What mass remains after 11 400 years?\n  Answer: 11 400 years is 2 half-lives, so 6.0 g -> 3.0 g -> 1.5 g.\n- (d) The carbon atoms in the cloth are mainly carbon-12, a different isotope of carbon. What are isotopes?\n  Answer: Atoms of the same element with the same number of protons but a different number of neutrons (different nucleon number).\n- There are two sources of alpha radiation in some houses: radon gas in the air and solid americium in a smoke alarm. The alpha particles from radon are a greater risk to health than the alpha particles from americium. Explain why.\n  Answer: Radon gas is breathed in, so the source is inside the body and the alpha reaches the cells of the lungs directly; the americium is sealed outside the body and alpha is stopped by skin or a few cm of air.\n- A nucleus of radon-222 has 86 protons and 136 neutrons. Full decay: radon-220 has 86 protons. (a) How many protons in radon-220? (b) How many neutrons in radon-220?\n  Answer: 86 protons (same element, isotopes have the same proton number). Radon-220 has nucleon number 220, so neutrons = 220 - 86 = 134.\n- The table shows properties of alpha, beta and gamma. State the charge on an alpha particle and what emits a gamma ray. A machine makes aluminium foil and uses a radioactive source that emits beta particles to measure its thickness. Explain why beta particles are used rather than alpha particles or gamma rays.\n  Answer: Alpha charge +2; gamma rays are emitted by unstable nuclei. Beta particles pass through the foil but some are absorbed, so the count rate changes with thickness. Alpha particles would be stopped completely by the foil, and gamma rays mostly pass straight through so the change with thickness is too small.\n- A strontium-90 nucleus emits a beta particle: 90 38 Sr -> Y + 0 -1 e. (i) Complete the equation (nucleon number and proton number of Y). (ii) What happens to the number of protons in the nucleus?\n  Answer: Y is 90 39 Y (the beta particle carries away -1 charge, so a neutron becomes a proton). The number of protons increases by 1.\n- A radioactive source gives a count rate of 660 counts/min, corrected to 630 counts/min. (a) State two sources of background radiation. (b) Describe how the scientist should measure the background radiation and correct the readings. (c) Use the data: corrected count rate falls 630 -> 432 -> 300 -> 210 -> 150 -> 112 every 20 minutes. Find the half-life.\n  Answer: Background radiation comes from rocks/soil (radon gas) and cosmic rays (also food, medical X-rays). Measure the count rate with the source removed, then subtract this background count rate from every reading. Half-life: 630/2 = 315, which falls between 20 and 40 minutes, at about 35 minutes (accept 35-38 min).\n- Iodine-131 is a beta-emitting isotope used to treat thyroid cancer. It is allowed to enter the tumour. (a) The atomic (proton) number of iodine-131 is 53 and the decay is 131 53 I -> A Z Xe + 0 -1 e. What is the mass number of Xe? (b) Explain why iodine-131 is suitable for this treatment.\n  Answer: Mass number of Xe stays 131 (proton number rises to 54). Iodine-131 is suitable because it is a beta emitter (penetrates tissue a few mm to reach the tumour but not far outside), it has a short half-life so it decays quickly to a safe level, and iodine is taken up by the thyroid gland.\n- A beam with alpha, beta, gamma, neutrons and protons passes between two charged plates (negative plate below, positive plate above). State which are deflected upwards, downwards or not at all. Also, name a device used to detect alpha radiation.\n  Answer: Alpha and protons (positive) deflect towards the negative plate; beta (negative) deflects the opposite way towards the positive plate; gamma and neutrons (no charge) are not deflected. Alpha detection: Geiger-Muller tube (also photographic film or cloud chamber).\n- Alpha, beta and gamma are described as ionising. Put them in order of increasing ionisation and describe two ways these radiations can cause harm.\n  Answer: Order of increasing ionisation: gamma (least), beta, alpha (most). Harm: ionise molecules in cells, damaging DNA; this can mutate cells and cause cancer, or kill cells causing radiation burns.\n- The activity of a radioactive isotope falls from 2000 Bq to 1000 Bq in 140 s. (a) Find the half-life. (b) Suggest why the teacher takes a new reading every 20 s.\n  Answer: Half-life = 140 s (the time for the activity to halve from 2000 to 1000). Reading frequently lets her plot enough points to draw the curve and read the half-life accurately, and the count rate changes quickly at the start.\n- Granite contains a slowly decaying uranium isotope. Explain how scientists can use this radioactivity to find the age of a piece of granite. Explain why a uranium isotope with a half-life of 15 hours could not be used.\n  Answer: The ratio of uranium still present to the stable lead it decays into is measured. The half-life of the uranium is known. From the ratio the number of half-lives passed is found. Age = number of half-lives x half-life. A 15-hour half-life is far too short: all of it would have decayed long ago and the activity would be undetectable.\n",
+     "questions": [
+      {
+       "id": "atomic-radiation-q1",
+       "label": "Carbon-14 (4PH1 2019 Q1)",
+       "type": "mcq",
+       "marks": 3,
+       "text": "Carbon-14 is a radioactive isotope of carbon with symbol 14 6 C. (a)(i) The number of nucleons in a carbon-14 nucleus is",
+       "options": [
+        "6",
+        "8",
+        "14",
+        "20"
+       ],
+       "answer": "C",
+       "model": "14. The nucleon number (top number) is 14.",
+       "points": [
+        {
+         "text": "Nucleon number is 14",
+         "marks": "1",
+         "keywords": [
+          "14",
+          "nucleon"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q2",
+       "label": "Carbon-14 (4PH1 2019 Q1)",
+       "type": "mcq",
+       "marks": 2,
+       "text": "(a)(ii) The number of neutrons in a carbon-14 nucleus is",
+       "options": [
+        "6",
+        "8",
+        "14",
+        "20"
+       ],
+       "answer": "B",
+       "model": "8. Neutrons = nucleon number - proton number = 14 - 6 = 8.",
+       "points": [
+        {
+         "text": "8 neutrons: 14 - 6",
+         "marks": "1",
+         "keywords": [
+          "8",
+          "neutron"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q3",
+       "label": "Carbon-14 (4PH1 2019 Q1)",
+       "type": "mcq",
+       "marks": 1,
+       "text": "(b) When carbon-14 decays it emits a beta particle. What is a beta particle?",
+       "options": [
+        "an electron",
+        "a neutron",
+        "a nucleus",
+        "a proton"
+       ],
+       "answer": "A",
+       "model": "A beta particle is a fast-moving electron.",
+       "points": [
+        {
+         "text": "A beta particle is an electron",
+         "marks": "1",
+         "keywords": [
+          "electron"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q4",
+       "label": "Carbon-14 (4PH1 2019 Q1)",
+       "type": "mcq",
+       "marks": 1,
+       "text": "(c) Carbon-14 has a half-life of 5700 years. A sample of cloth contains 6.0 g of carbon-14. What mass remains after 11 400 years?",
+       "options": [
+        "1.5 g",
+        "2.0 g",
+        "2.5 g",
+        "3.0 g"
+       ],
+       "answer": "A",
+       "model": "11 400 years is 2 half-lives, so 6.0 g -> 3.0 g -> 1.5 g.",
+       "points": [
+        {
+         "text": "1.5 g (two half-lives)",
+         "marks": "1",
+         "keywords": [
+          "1.5",
+          "1,5"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q5",
+       "label": "Carbon-14 (4PH1 2019 Q1)",
+       "type": "written",
+       "marks": 2,
+       "text": "(d) The carbon atoms in the cloth are mainly carbon-12, a different isotope of carbon. What are isotopes?",
+       "options": [],
+       "answer": "",
+       "model": "Atoms of the same element with the same number of protons but a different number of neutrons (different nucleon number).",
+       "points": [
+        {
+         "text": "Same element / same proton number",
+         "marks": "1",
+         "keywords": [
+          "same",
+          "proton",
+          "element"
+         ]
+        },
+        {
+         "text": "Different number of neutrons",
+         "marks": "1",
+         "keywords": [
+          "neutron",
+          "different"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q6",
+       "label": "Radon-220 (4PH1 2017 Q8)",
+       "type": "written",
+       "marks": 2,
+       "text": "There are two sources of alpha radiation in some houses: radon gas in the air and solid americium in a smoke alarm. The alpha particles from radon are a greater risk to health than the alpha particles from americium. Explain why.",
+       "options": [],
+       "answer": "",
+       "model": "Radon gas is breathed in, so the source is inside the body and the alpha reaches the cells of the lungs directly; the americium is sealed outside the body and alpha is stopped by skin or a few cm of air.",
+       "points": [
+        {
+         "text": "Radon is inhaled / inside the body",
+         "marks": "1",
+         "keywords": [
+          "inhale",
+          "breath",
+          "inside",
+          "lungs",
+          "gas"
+         ]
+        },
+        {
+         "text": "Alpha stopped by skin or air outside, so americium does not reach cells",
+         "marks": "1",
+         "keywords": [
+          "skin",
+          "outside",
+          "stopped",
+          "reaches",
+          "sealed"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q7",
+       "label": "Radon-220 (4PH1 2017 Q8)",
+       "type": "written",
+       "marks": 3,
+       "text": "A nucleus of radon-222 has 86 protons and 136 neutrons. Full decay: radon-220 has 86 protons. (a) How many protons in radon-220? (b) How many neutrons in radon-220?",
+       "options": [],
+       "answer": "",
+       "model": "86 protons (same element, isotopes have the same proton number). Radon-220 has nucleon number 220, so neutrons = 220 - 86 = 134.",
+       "points": [
+        {
+         "text": "86 protons",
+         "marks": "1",
+         "keywords": [
+          "86"
+         ]
+        },
+        {
+         "text": "134 neutrons (220 - 86)",
+         "marks": "1",
+         "keywords": [
+          "134"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q8",
+       "label": "Ionising radiations (4PH1 2019)",
+       "type": "written",
+       "marks": 3,
+       "text": "The table shows properties of alpha, beta and gamma. State the charge on an alpha particle and what emits a gamma ray. A machine makes aluminium foil and uses a radioactive source that emits beta particles to measure its thickness. Explain why beta particles are used rather than alpha particles or gamma rays.",
+       "options": [],
+       "answer": "",
+       "model": "Alpha charge +2; gamma rays are emitted by unstable nuclei. Beta particles pass through the foil but some are absorbed, so the count rate changes with thickness. Alpha particles would be stopped completely by the foil, and gamma rays mostly pass straight through so the change with thickness is too small.",
+       "points": [
+        {
+         "text": "Alpha charge +2",
+         "marks": "1",
+         "keywords": [
+          "+2",
+          "2"
+         ]
+        },
+        {
+         "text": "Beta partly absorbed so count rate depends on thickness",
+         "marks": "1",
+         "keywords": [
+          "absorb",
+          "pass",
+          "thickness",
+          "count"
+         ]
+        },
+        {
+         "text": "Alpha stopped completely / gamma barely absorbed",
+         "marks": "1",
+         "keywords": [
+          "stopped",
+          "gamma",
+          "too penetrating",
+          "small"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q9",
+       "label": "Strontium-90 beta decay (4PH1 2020)",
+       "type": "written",
+       "marks": 2,
+       "text": "A strontium-90 nucleus emits a beta particle: 90 38 Sr -> Y + 0 -1 e. (i) Complete the equation (nucleon number and proton number of Y). (ii) What happens to the number of protons in the nucleus?",
+       "options": [],
+       "answer": "",
+       "model": "Y is 90 39 Y (the beta particle carries away -1 charge, so a neutron becomes a proton). The number of protons increases by 1.",
+       "points": [
+        {
+         "text": "Y has mass number 90 and proton number 39 (yttrium)",
+         "marks": "1",
+         "keywords": [
+          "39",
+          "90"
+         ]
+        },
+        {
+         "text": "Number of protons increases",
+         "marks": "1",
+         "keywords": [
+          "increase",
+          "proton"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q10",
+       "label": "Count rate and half-life (4PH1 2018 Q12)",
+       "type": "written",
+       "marks": 6,
+       "text": "A radioactive source gives a count rate of 660 counts/min, corrected to 630 counts/min. (a) State two sources of background radiation. (b) Describe how the scientist should measure the background radiation and correct the readings. (c) Use the data: corrected count rate falls 630 -> 432 -> 300 -> 210 -> 150 -> 112 every 20 minutes. Find the half-life.",
+       "options": [],
+       "answer": "",
+       "model": "Background radiation comes from rocks/soil (radon gas) and cosmic rays (also food, medical X-rays). Measure the count rate with the source removed, then subtract this background count rate from every reading. Half-life: 630/2 = 315, which falls between 20 and 40 minutes, at about 35 minutes (accept 35-38 min).",
+       "points": [
+        {
+         "text": "Rocks/radon",
+         "marks": "1",
+         "keywords": [
+          "rock",
+          "radon",
+          "soil",
+          "food",
+          "cosmic"
+         ]
+        },
+        {
+         "text": "Cosmic rays",
+         "marks": "1",
+         "keywords": [
+          "cosmic",
+          "space"
+         ]
+        },
+        {
+         "text": "Measure with no source",
+         "marks": "1",
+         "keywords": [
+          "no source",
+          "without",
+          "removed",
+          "no radioactive"
+         ]
+        },
+        {
+         "text": "Subtract background from each reading",
+         "marks": "1",
+         "keywords": [
+          "subtract",
+          "minus",
+          "background"
+         ]
+        },
+        {
+         "text": "Find time for count to halve from 630 to 315",
+         "marks": "1",
+         "keywords": [
+          "315",
+          "half"
+         ]
+        },
+        {
+         "text": "About 35 minutes (35-38)",
+         "marks": "1",
+         "keywords": [
+          "35",
+          "36",
+          "37",
+          "38"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q11",
+       "label": "Iodine-131 (4PH1 2017)",
+       "type": "written",
+       "marks": 3,
+       "text": "Iodine-131 is a beta-emitting isotope used to treat thyroid cancer. It is allowed to enter the tumour. (a) The atomic (proton) number of iodine-131 is 53 and the decay is 131 53 I -> A Z Xe + 0 -1 e. What is the mass number of Xe? (b) Explain why iodine-131 is suitable for this treatment.",
+       "options": [],
+       "answer": "",
+       "model": "Mass number of Xe stays 131 (proton number rises to 54). Iodine-131 is suitable because it is a beta emitter (penetrates tissue a few mm to reach the tumour but not far outside), it has a short half-life so it decays quickly to a safe level, and iodine is taken up by the thyroid gland.",
+       "points": [
+        {
+         "text": "Mass number 131",
+         "marks": "1",
+         "keywords": [
+          "131"
+         ]
+        },
+        {
+         "text": "Beta penetrates to the tumour / short half-life",
+         "marks": "1",
+         "keywords": [
+          "bet",
+          "half",
+          "short",
+          "penetrat"
+         ]
+        },
+        {
+         "text": "Absorbed by the thyroid",
+         "marks": "1",
+         "keywords": [
+          "thyroid",
+          "absorb",
+          "taken up"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q12",
+       "label": "Deflection and film badges (4PH1 2019 Q2/Q7)",
+       "type": "written",
+       "marks": 3,
+       "text": "A beam with alpha, beta, gamma, neutrons and protons passes between two charged plates (negative plate below, positive plate above). State which are deflected upwards, downwards or not at all. Also, name a device used to detect alpha radiation.",
+       "options": [],
+       "answer": "",
+       "model": "Alpha and protons (positive) deflect towards the negative plate; beta (negative) deflects the opposite way towards the positive plate; gamma and neutrons (no charge) are not deflected. Alpha detection: Geiger-Muller tube (also photographic film or cloud chamber).",
+       "points": [
+        {
+         "text": "Alpha and protons towards the negative plate",
+         "marks": "1",
+         "keywords": [
+          "alpha",
+          "proton",
+          "negative"
+         ]
+        },
+        {
+         "text": "Beta opposite direction towards the positive plate",
+         "marks": "1",
+         "keywords": [
+          "beta",
+          "positive"
+         ]
+        },
+        {
+         "text": "Gamma and neutrons not deflected",
+         "marks": "1",
+         "keywords": [
+          "gamma",
+          "neutron",
+          "not deflected",
+          "not"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q13",
+       "label": "Electric field deflection (4PH1 2020 Q2)",
+       "type": "written",
+       "marks": 2,
+       "text": "Alpha, beta and gamma are described as ionising. Put them in order of increasing ionisation and describe two ways these radiations can cause harm.",
+       "options": [],
+       "answer": "",
+       "model": "Order of increasing ionisation: gamma (least), beta, alpha (most). Harm: ionise molecules in cells, damaging DNA; this can mutate cells and cause cancer, or kill cells causing radiation burns.",
+       "points": [
+        {
+         "text": "Gamma, beta, alpha (increasing)",
+         "marks": "1",
+         "keywords": [
+          "gamma",
+          "beta",
+          "alpha"
+         ]
+        },
+        {
+         "text": "Ionises cells or DNA causing cancer (or cell damage)",
+         "marks": "1",
+         "keywords": [
+          "cancer",
+          "dna",
+          "kill",
+          "damage",
+          "mutat"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q14",
+       "label": "Half-life graph (4PH1 2018)",
+       "type": "written",
+       "marks": 3,
+       "text": "The activity of a radioactive isotope falls from 2000 Bq to 1000 Bq in 140 s. (a) Find the half-life. (b) Suggest why the teacher takes a new reading every 20 s.",
+       "options": [],
+       "answer": "",
+       "model": "Half-life = 140 s (the time for the activity to halve from 2000 to 1000). Reading frequently lets her plot enough points to draw the curve and read the half-life accurately, and the count rate changes quickly at the start.",
+       "points": [
+        {
+         "text": "140 s",
+         "marks": "1",
+         "keywords": [
+          "140"
+         ]
+        },
+        {
+         "text": "Enough points for a curve",
+         "marks": "1",
+         "keywords": [
+          "points",
+          "curve",
+          "plot"
+         ]
+        },
+        {
+         "text": "Activity changes fast / more accurate",
+         "marks": "1",
+         "keywords": [
+          "accurate",
+          "fast",
+          "quick"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "atomic-radiation-q15",
+       "label": "Radioactive dating (4PH1 2018 Q4)",
+       "type": "written",
+       "marks": 4,
+       "text": "Granite contains a slowly decaying uranium isotope. Explain how scientists can use this radioactivity to find the age of a piece of granite. Explain why a uranium isotope with a half-life of 15 hours could not be used.",
+       "options": [],
+       "answer": "",
+       "model": "The ratio of uranium still present to the stable lead it decays into is measured. The half-life of the uranium is known. From the ratio the number of half-lives passed is found. Age = number of half-lives x half-life. A 15-hour half-life is far too short: all of it would have decayed long ago and the activity would be undetectable.",
+       "points": [
+        {
+         "text": "Measure amounts of uranium and its daughter product",
+         "marks": "1",
+         "keywords": [
+          "uranium",
+          "lead",
+          "ratio",
+          "amount"
+         ]
+        },
+        {
+         "text": "Known half-life",
+         "marks": "1",
+         "keywords": [
+          "half-life",
+          "known"
+         ]
+        },
+        {
+         "text": "Number of half-lives elapsed from ratio, age = half-lives x half-life",
+         "marks": "1",
+         "keywords": [
+          "half-lives",
+          "age",
+          "calculate"
+         ]
+        },
+        {
+         "text": "15 h is far too short: would all have decayed",
+         "marks": "1",
+         "keywords": [
+          "short",
+          "decayed",
+          "gone",
+          "undetect"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "name": "Waves",
+   "lessons": [
+    {
+     "id": "waves-properties",
+     "title": "Wave properties, sound and electromagnetic waves",
+     "text": "Waves transfer energy without transferring matter. A wave has wavelength (distance between two crests), amplitude (maximum height from rest to crest), frequency (waves per second, Hz) and period (time for one wave, T = 1/f). Wave speed = frequency x wavelength (v = f x lambda). The electromagnetic spectrum from longest to shortest wavelength (lowest to highest frequency) is radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma. All electromagnetic waves travel at the same speed (3 x 10^8 m/s) in a vacuum and are transverse. Uses: radio and microwaves for communications, microwaves for cooking and satellite, infrared for heating and remote controls, ultraviolet for sunburn and sterilising, X-rays for looking at internal structure, gamma for sterilising and cancer treatment. Transverse waves vibrate perpendicular to the direction of travel (light); longitudinal waves vibrate parallel (sound, with compressions and rarefactions). For sound, amplitude controls loudness and frequency controls pitch. On an oscilloscope, frequency = 1 / (time for one wave); with X scale 0.001 s per square, one wave of 4 squares has period 0.004 s and frequency 250 Hz.\n\nWorked questions and answers:\n- A man watches sea waves. The crests pass him every 5 s. (a) State the name for the time for one wave. (b) Calculate the frequency of these waves.\n  Answer: The time between crests is the period, 5 s. Frequency = 1 / period = 1 / 5 = 0.2 Hz.\n- The table shows gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, radio. (a) State two sections used for communications. (b) State two sections used for cooking. (c) Which section has the highest frequency? (d) A radio station broadcasts at 200 kHz. The wavelength is 1500 m. State the equation linking wave speed, frequency and wavelength, and calculate the speed of the radio waves.\n  Answer: Communications: radio waves and microwaves (also infrared for short links). Cooking: microwaves and infrared. Highest frequency: gamma rays. v = f x lambda = 200 000 Hz x 1500 m = 3 x 10^8 m/s.\n- radio waves, ..., infrared, visible light, ultraviolet, ..., gamma rays. (a) Name the two missing parts A and B. (b) Which property is the same for all the waves emitted by the Sun? (c) Which type causes sunburn and snow blindness?\n  Answer: A = microwaves, B = X-rays. All electromagnetic waves travel at the same speed in a vacuum. Ultraviolet causes sunburn and snow blindness.\n- A microphone is connected to an oscilloscope: Y 1 square = 1 V, X 1 square = 0.001 s. The trace completes 2 full waves across 8 squares. (a) What is the period of the sound wave? (b) What is its frequency?\n  Answer: 2 waves in 8 squares means 4 squares per wave. Period = 4 x 0.001 = 0.004 s. Frequency = 1 / 0.004 = 250 Hz.\n- A student writes sentences about electromagnetic waves; his teacher circles one mistake in each. Write the correction for each: (1) EM waves travel at 3 x 10^2 m/s in a vacuum; (2) Sound waves are electromagnetic; (3) Infra-red waves are the most harmful to people; (4) Gamma waves are used for heating up food; (5) Radio waves have the highest frequency; (6) Gamma waves have a very long wavelength.\n  Answer: (1) 3 x 10^8 m/s. (2) Sound waves are not electromagnetic (they need a medium; they are longitudinal). (3) Gamma rays (or ultraviolet) are the most harmful. (4) Microwaves (or infrared) heat food. (5) Gamma rays have the highest frequency. (6) Gamma waves have a very short wavelength.\n- (a) Which property of a sound wave should be increased to make the sound louder? (b) Which property to make a higher pitched sound? (c) Give an example of a transverse wave. (d) Describe how the vibrations of longitudinal and transverse waves differ.\n  Answer: Louder: amplitude. Higher pitch: frequency. A transverse wave example: light (or water surface waves, waves on a string). In a transverse wave the vibrations are perpendicular to the direction of travel; in a longitudinal wave they are parallel to the direction of travel (same direction as the wave).\n- The diagram shows a water wave labelled A, B, C and D. (a) Which letter is the wavelength? (b) Which letter is the amplitude? (c) The water wave is transverse. State a similarity and a difference between transverse and longitudinal waves.\n  Answer: Similarity: both transfer energy (and can be reflected/refracted, have frequency and wavelength). Difference: in transverse waves the vibrations are perpendicular to the direction of travel; in longitudinal waves they are parallel.\n- Which statement about sound waves is correct?\n  Answer: Sound waves are longitudinal.\n- (a)(i) Which has the shortest wavelength? (ii) Which statement is not correct? (iii) Which is a use for X-rays?\n  Answer: (i) Ultraviolet has the shortest wavelength of those listed. (ii) A is not correct: electromagnetic waves are transverse. (iii) X-rays look at the internal structure of objects.\n",
+     "questions": [
+      {
+       "id": "waves-properties-q1",
+       "label": "Wave on the sea (4PH1 2016 Q1)",
+       "type": "written",
+       "marks": 4,
+       "text": "A man watches sea waves. The crests pass him every 5 s. (a) State the name for the time for one wave. (b) Calculate the frequency of these waves.",
+       "options": [],
+       "answer": "",
+       "model": "The time between crests is the period, 5 s. Frequency = 1 / period = 1 / 5 = 0.2 Hz.",
+       "points": [
+        {
+         "text": "Period = 5 s",
+         "marks": "1",
+         "keywords": [
+          "period",
+          "5"
+         ]
+        },
+        {
+         "text": "f = 1 / T",
+         "marks": "1",
+         "keywords": [
+          "1/t",
+          "1 / t",
+          "1/5",
+          "divide"
+         ]
+        },
+        {
+         "text": "0.2 Hz",
+         "marks": "1",
+         "keywords": [
+          "0.2",
+          "0,2"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q2",
+       "label": "EM spectrum table (4PH1 2019 Q1)",
+       "type": "written",
+       "marks": 6,
+       "text": "The table shows gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, radio. (a) State two sections used for communications. (b) State two sections used for cooking. (c) Which section has the highest frequency? (d) A radio station broadcasts at 200 kHz. The wavelength is 1500 m. State the equation linking wave speed, frequency and wavelength, and calculate the speed of the radio waves.",
+       "options": [],
+       "answer": "",
+       "model": "Communications: radio waves and microwaves (also infrared for short links). Cooking: microwaves and infrared. Highest frequency: gamma rays. v = f x lambda = 200 000 Hz x 1500 m = 3 x 10^8 m/s.",
+       "points": [
+        {
+         "text": "Radio and microwaves for communications",
+         "marks": "1",
+         "keywords": [
+          "radio",
+          "microwave"
+         ]
+        },
+        {
+         "text": "Microwave and infrared for cooking",
+         "marks": "1",
+         "keywords": [
+          "microwave",
+          "infrared"
+         ]
+        },
+        {
+         "text": "Gamma rays have the highest frequency",
+         "marks": "1",
+         "keywords": [
+          "gamma"
+         ]
+        },
+        {
+         "text": "v = f x wavelength",
+         "marks": "1",
+         "keywords": [
+          "v = f",
+          "f x",
+          "f×",
+          "wavelength"
+         ]
+        },
+        {
+         "text": "200 000 x 1500",
+         "marks": "1",
+         "keywords": [
+          "200000",
+          "200 000",
+          "200000",
+          "200 kHz"
+         ]
+        },
+        {
+         "text": "3 x 10^8 m/s with unit",
+         "marks": "1",
+         "keywords": [
+          "300000000",
+          "3 x 10",
+          "3x10",
+          "3 × 10"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q3",
+       "label": "EM spectrum missing names (4PH1 2017 Q1)",
+       "type": "written",
+       "marks": 4,
+       "text": "radio waves, ..., infrared, visible light, ultraviolet, ..., gamma rays. (a) Name the two missing parts A and B. (b) Which property is the same for all the waves emitted by the Sun? (c) Which type causes sunburn and snow blindness?",
+       "options": [],
+       "answer": "",
+       "model": "A = microwaves, B = X-rays. All electromagnetic waves travel at the same speed in a vacuum. Ultraviolet causes sunburn and snow blindness.",
+       "points": [
+        {
+         "text": "Microwaves",
+         "marks": "1",
+         "keywords": [
+          "microwave"
+         ]
+        },
+        {
+         "text": "X-rays",
+         "marks": "1",
+         "keywords": [
+          "x-ray",
+          "x ray",
+          "xray"
+         ]
+        },
+        {
+         "text": "Same speed",
+         "marks": "1",
+         "keywords": [
+          "speed"
+         ]
+        },
+        {
+         "text": "Ultraviolet",
+         "marks": "1",
+         "keywords": [
+          "ultraviolet",
+          "uv"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q4",
+       "label": "Oscilloscope trace (4PH1 2018 Q2)",
+       "type": "written",
+       "marks": 4,
+       "text": "A microphone is connected to an oscilloscope: Y 1 square = 1 V, X 1 square = 0.001 s. The trace completes 2 full waves across 8 squares. (a) What is the period of the sound wave? (b) What is its frequency?",
+       "options": [],
+       "answer": "",
+       "model": "2 waves in 8 squares means 4 squares per wave. Period = 4 x 0.001 = 0.004 s. Frequency = 1 / 0.004 = 250 Hz.",
+       "points": [
+        {
+         "text": "Period = 0.004 s (4 squares x 0.001)",
+         "marks": "1",
+         "keywords": [
+          "0.004",
+          "4 x",
+          "4 squares"
+         ]
+        },
+        {
+         "text": "f = 1 / T",
+         "marks": "1",
+         "keywords": [
+          "1/0.004",
+          "1 / t",
+          "divide"
+         ]
+        },
+        {
+         "text": "250 Hz",
+         "marks": "1",
+         "keywords": [
+          "250"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q5",
+       "label": "EM mistakes table (4PH1 2019 Q1)",
+       "type": "written",
+       "marks": 5,
+       "text": "A student writes sentences about electromagnetic waves; his teacher circles one mistake in each. Write the correction for each: (1) EM waves travel at 3 x 10^2 m/s in a vacuum; (2) Sound waves are electromagnetic; (3) Infra-red waves are the most harmful to people; (4) Gamma waves are used for heating up food; (5) Radio waves have the highest frequency; (6) Gamma waves have a very long wavelength.",
+       "options": [],
+       "answer": "",
+       "model": "(1) 3 x 10^8 m/s. (2) Sound waves are not electromagnetic (they need a medium; they are longitudinal). (3) Gamma rays (or ultraviolet) are the most harmful. (4) Microwaves (or infrared) heat food. (5) Gamma rays have the highest frequency. (6) Gamma waves have a very short wavelength.",
+       "points": [
+        {
+         "text": "3 x 10^8 m/s",
+         "marks": "1",
+         "keywords": [
+          "10^8",
+          "10 8",
+          "108",
+          "10⁸",
+          "8"
+         ]
+        },
+        {
+         "text": "Sound is not electromagnetic (longitudinal, needs a medium)",
+         "marks": "1",
+         "keywords": [
+          "not electromagnetic",
+          "longitudinal",
+          "medium",
+          "mechanical"
+         ]
+        },
+        {
+         "text": "Gamma/UV most harmful",
+         "marks": "1",
+         "keywords": [
+          "gamma",
+          "ultraviolet",
+          "uv"
+         ]
+        },
+        {
+         "text": "Microwaves/infrared heat food",
+         "marks": "1",
+         "keywords": [
+          "microwave",
+          "infrared",
+          "infra-red"
+         ]
+        },
+        {
+         "text": "Gamma highest frequency and very short wavelength",
+         "marks": "1",
+         "keywords": [
+          "gamma",
+          "short"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q6",
+       "label": "Sound from a loudspeaker (4PH1 2019 Q5)",
+       "type": "written",
+       "marks": 5,
+       "text": "(a) Which property of a sound wave should be increased to make the sound louder? (b) Which property to make a higher pitched sound? (c) Give an example of a transverse wave. (d) Describe how the vibrations of longitudinal and transverse waves differ.",
+       "options": [],
+       "answer": "",
+       "model": "Louder: amplitude. Higher pitch: frequency. A transverse wave example: light (or water surface waves, waves on a string). In a transverse wave the vibrations are perpendicular to the direction of travel; in a longitudinal wave they are parallel to the direction of travel (same direction as the wave).",
+       "points": [
+        {
+         "text": "Amplitude",
+         "marks": "1",
+         "keywords": [
+          "amplitude"
+         ]
+        },
+        {
+         "text": "Frequency",
+         "marks": "1",
+         "keywords": [
+          "frequency"
+         ]
+        },
+        {
+         "text": "Light/water/string wave",
+         "marks": "1",
+         "keywords": [
+          "light",
+          "water",
+          "string",
+          "wave on"
+         ]
+        },
+        {
+         "text": "Transverse: perpendicular",
+         "marks": "1",
+         "keywords": [
+          "perpendicular",
+          "right angle",
+          "90"
+         ]
+        },
+        {
+         "text": "Longitudinal: parallel",
+         "marks": "1",
+         "keywords": [
+          "parallel",
+          "same direction",
+          "along"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q7",
+       "label": "Water wave (4PH1 2019 Q1)",
+       "type": "written",
+       "marks": 4,
+       "text": "The diagram shows a water wave labelled A, B, C and D. (a) Which letter is the wavelength? (b) Which letter is the amplitude? (c) The water wave is transverse. State a similarity and a difference between transverse and longitudinal waves.",
+       "options": [],
+       "answer": "",
+       "model": "Similarity: both transfer energy (and can be reflected/refracted, have frequency and wavelength). Difference: in transverse waves the vibrations are perpendicular to the direction of travel; in longitudinal waves they are parallel.",
+       "points": [
+        {
+         "text": "Wavelength letter (crest to crest / trough to trough)",
+         "marks": "1",
+         "keywords": [
+          "wavelength"
+         ]
+        },
+        {
+         "text": "Amplitude letter (rest to crest)",
+         "marks": "1",
+         "keywords": [
+          "amplitude"
+         ]
+        },
+        {
+         "text": "Both transfer energy",
+         "marks": "1",
+         "keywords": [
+          "energy",
+          "transfer"
+         ]
+        },
+        {
+         "text": "Transverse perpendicular, longitudinal parallel",
+         "marks": "1",
+         "keywords": [
+          "perpendicular",
+          "parallel"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q8",
+       "label": "Sound waves MCQ (4PH1 2019)",
+       "type": "mcq",
+       "marks": 1,
+       "text": "Which statement about sound waves is correct?",
+       "options": [
+        "sound waves cannot be reflected",
+        "sound waves are electromagnetic",
+        "sound waves are longitudinal",
+        "sound waves are transverse"
+       ],
+       "answer": "C",
+       "model": "Sound waves are longitudinal.",
+       "points": [
+        {
+         "text": "Longitudinal",
+         "marks": "1",
+         "keywords": [
+          "longitudinal"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "waves-properties-q9",
+       "label": "EM waves MCQ (4PH1 2020)",
+       "type": "mcq",
+       "marks": 3,
+       "text": "(a)(i) Which has the shortest wavelength? (ii) Which statement is not correct? (iii) Which is a use for X-rays?",
+       "options": [
+        "(a) infrared (b) microwaves (c) ultraviolet (d) visible light | (ii) A EM waves are longitudinal B EM waves can transfer energy C EM waves can travel between stars D EM waves travel at the same speed in free space | (iii) A broadcasting television B cooking a potato C looking at the internal structure of objects D night vision goggles"
+       ],
+       "answer": "C",
+       "model": "(i) Ultraviolet has the shortest wavelength of those listed. (ii) A is not correct: electromagnetic waves are transverse. (iii) X-rays look at the internal structure of objects.",
+       "points": [
+        {
+         "text": "Ultraviolet",
+         "marks": "1",
+         "keywords": [
+          "ultraviolet"
+         ]
+        },
+        {
+         "text": "EM waves are transverse (A not correct)",
+         "marks": "1",
+         "keywords": [
+          "transverse",
+          "not a"
+         ]
+        },
+        {
+         "text": "Internal structure (C)",
+         "marks": "1",
+         "keywords": [
+          "internal",
+          "structure"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "density",
+   "name": "Density",
+   "lessons": [
+    {
+     "id": "density-core",
+     "title": "Density, mass and volume",
+     "text": "Density is the mass per unit volume: density = mass / volume (rho = m / V). A measuring cylinder measures volume; an electronic balance measures mass. Units: g/cm3 or kg/m3 (1 g/cm3 = 1000 kg/m3). For the same material, density is the same whatever the size of the object, because both mass and volume increase together. To find the density of a stone: measure its mass on a balance, put water in a measuring cylinder and record the start volume, lower the stone in and record the new volume; the volume of the stone is the difference; density = mass / volume.\n\nWorked questions and answers:\n- A student measures the density of water with a measuring cylinder and an electronic balance. (a) State the equation linking density, mass and volume. (b) Which is a correct unit for density? (c) What is measured by an electronic balance?\n  Answer: density = mass / volume. Correct unit: g/cm3. The electronic balance measures mass.\n- Kalpana says a bigger stone has a higher density because it is heavier. Christine says the density is the same whatever the size, as long as it is the same type of rock. Who is correct? Explain your answer.\n  Answer: Christine is correct. Density = mass / volume; a bigger piece of the same rock has more mass but also more volume, in the same ratio, so the density stays the same.\n",
+     "questions": [
+      {
+       "id": "density-core-q1",
+       "label": "Density of water (4PH1 Q2)",
+       "type": "written",
+       "marks": 3,
+       "text": "A student measures the density of water with a measuring cylinder and an electronic balance. (a) State the equation linking density, mass and volume. (b) Which is a correct unit for density? (c) What is measured by an electronic balance?",
+       "options": [],
+       "answer": "",
+       "model": "density = mass / volume. Correct unit: g/cm3. The electronic balance measures mass.",
+       "points": [
+        {
+         "text": "density = mass / volume",
+         "marks": "1",
+         "keywords": [
+          "mass",
+          "volume"
+         ]
+        },
+        {
+         "text": "g/cm3",
+         "marks": "1",
+         "keywords": [
+          "g/cm3",
+          "g/cm³",
+          "g/cm^3",
+          "kg/m3"
+         ]
+        },
+        {
+         "text": "Mass",
+         "marks": "1",
+         "keywords": [
+          "mass"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "density-core-q2",
+       "label": "Kalpana and the stone (4PH1 2016 Q5)",
+       "type": "written",
+       "marks": 2,
+       "text": "Kalpana says a bigger stone has a higher density because it is heavier. Christine says the density is the same whatever the size, as long as it is the same type of rock. Who is correct? Explain your answer.",
+       "options": [],
+       "answer": "",
+       "model": "Christine is correct. Density = mass / volume; a bigger piece of the same rock has more mass but also more volume, in the same ratio, so the density stays the same.",
+       "points": [
+        {
+         "text": "Christine",
+         "marks": "1",
+         "keywords": [
+          "christine"
+         ]
+        },
+        {
+         "text": "Mass and volume both increase in the same ratio",
+         "marks": "1",
+         "keywords": [
+          "volume",
+          "ratio",
+          "same"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mechanics",
+   "name": "Mechanics",
+   "lessons": [
+    {
+     "id": "mechanics-motion",
+     "title": "Motion graphs, momentum and moments",
+     "text": "For a falling object the velocity-time graph is a straight line through the origin (if air resistance is ignored). The gradient of a velocity-time graph is the acceleration (acceleration of free fall g is about 9.8 or 10 m/s2). The area under a velocity-time graph is the distance travelled. Momentum = mass x velocity (p = m v), in kg m/s. Resultant force = change in momentum / time taken (F = delta p / t), also force = mass x acceleration. A moment = force x perpendicular distance from the pivot. For a lever, a smaller distance from the pivot means a bigger force is needed to make the same turning effect (moment), so using the handle further from the pivot is easier.\n\nWorked questions and answers:\n- A hammer of mass 0.50 kg hits a nail with velocity 3.1 m/s downwards. (i) State the relationship between momentum, mass and velocity. (ii) Calculate the momentum of the hammer. (iii) The hammer stops in 0.070 s. Calculate the force that causes this.\n  Answer: p = m x v = 0.50 x 3.1 = 1.55 kg m/s. F = change in momentum / time = 1.55 / 0.070 = 22.1 N (about 22 N).\n- A coin is dropped from a height. Its velocity-time graph is a straight line reaching 5.9 m/s at 0.6 s. (a) What is the acceleration? (b) What feature of the graph gives the distance fallen?\n  Answer: Acceleration = gradient = 5.9 / 0.6 = 9.8 m/s2 (about 10 m/s2). The distance is the area under the graph.\n- The force acting on lever R is only 0.02 m from its pivot. Explain why the minimum force needed to turn lever R is likely to be more than 7 N.\n  Answer: Moment = force x distance from pivot. The distance is very small (0.02 m), so to produce the same moment the force must be larger.\n",
+     "questions": [
+      {
+       "id": "mechanics-motion-q1",
+       "label": "Momentum of a hammer (4PH1 2018 Q6)",
+       "type": "written",
+       "marks": 5,
+       "text": "A hammer of mass 0.50 kg hits a nail with velocity 3.1 m/s downwards. (i) State the relationship between momentum, mass and velocity. (ii) Calculate the momentum of the hammer. (iii) The hammer stops in 0.070 s. Calculate the force that causes this.",
+       "options": [],
+       "answer": "",
+       "model": "p = m x v = 0.50 x 3.1 = 1.55 kg m/s. F = change in momentum / time = 1.55 / 0.070 = 22.1 N (about 22 N).",
+       "points": [
+        {
+         "text": "p = mass x velocity",
+         "marks": "1",
+         "keywords": [
+          "momentum",
+          "mass",
+          "velocity"
+         ]
+        },
+        {
+         "text": "0.50 x 3.1",
+         "marks": "1",
+         "keywords": [
+          "0.5",
+          "3.1"
+         ]
+        },
+        {
+         "text": "1.55 kg m/s",
+         "marks": "1",
+         "keywords": [
+          "1.55"
+         ]
+        },
+        {
+         "text": "F = change in momentum / time",
+         "marks": "1",
+         "keywords": [
+          "/",
+          "time",
+          "change"
+         ]
+        },
+        {
+         "text": "22 N (22.1)",
+         "marks": "1",
+         "keywords": [
+          "22"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "mechanics-motion-q2",
+       "label": "Falling coin (4PH1 2019 Q7)",
+       "type": "written",
+       "marks": 3,
+       "text": "A coin is dropped from a height. Its velocity-time graph is a straight line reaching 5.9 m/s at 0.6 s. (a) What is the acceleration? (b) What feature of the graph gives the distance fallen?",
+       "options": [],
+       "answer": "",
+       "model": "Acceleration = gradient = 5.9 / 0.6 = 9.8 m/s2 (about 10 m/s2). The distance is the area under the graph.",
+       "points": [
+        {
+         "text": "Gradient = velocity / time",
+         "marks": "1",
+         "keywords": [
+          "gradient",
+          "9.8",
+          "9.8 m",
+          "10"
+         ]
+        },
+        {
+         "text": "9.8 m/s2",
+         "marks": "1",
+         "keywords": [
+          "9.8"
+         ]
+        },
+        {
+         "text": "Area under graph",
+         "marks": "1",
+         "keywords": [
+          "area"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "mechanics-motion-q3",
+       "label": "Lever R (4PH1 2019 Q5)",
+       "type": "written",
+       "marks": 2,
+       "text": "The force acting on lever R is only 0.02 m from its pivot. Explain why the minimum force needed to turn lever R is likely to be more than 7 N.",
+       "options": [],
+       "answer": "",
+       "model": "Moment = force x distance from pivot. The distance is very small (0.02 m), so to produce the same moment the force must be larger.",
+       "points": [
+        {
+         "text": "Moment = force x distance",
+         "marks": "1",
+         "keywords": [
+          "moment",
+          "distance"
+         ]
+        },
+        {
+         "text": "Small distance means larger force needed",
+         "marks": "1",
+         "keywords": [
+          "small",
+          "larger",
+          "more force",
+          "bigger"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal Physics",
+   "lessons": [
+    {
+     "id": "thermal-radiation",
+     "title": "Leslie's cube and thermal radiation",
+     "text": "All objects emit infrared radiation. Higher temperature means more radiation emitted. Surfaces matter: matt (dull) black surfaces are the best emitters and absorbers of infrared; shiny silver surfaces are poor emitters and reflect radiation. In Leslie's cube filled with boiling water, the meter readings are highest for shiny black, then dull black, then dull silver, lowest for shiny silver. This shows that the colour and surface type affect how much radiation is emitted. For a car: thinking distance depends on speed, tiredness, alcohol or drugs and distractions; braking distance depends on speed, mass, road and tyre conditions and brakes.\n\nWorked questions and answers:\n- Leslie's cube with four different vertical surfaces is filled with boiling water. Meter readings: shiny black 87, dull black 70, dull silver 61, shiny silver 47. (a) What can you conclude from these results? (b) Which surface emits the most and which the least?\n  Answer: The surface of the object affects how much infrared radiation it emits: black surfaces emit more than silver, and matt surfaces emit more than shiny ones. Most: shiny black. Least: shiny silver.\n- The speed of a car affects the thinking distance and the braking distance. Discuss other factors that affect the thinking distance and the braking distance.\n  Answer: Thinking distance: tiredness, alcohol or drugs, distractions (phone, music), poor visibility. Braking distance: mass of the car, worn brakes, worn or under-inflated tyres, wet or icy road, downhill slope.\n",
+     "questions": [
+      {
+       "id": "thermal-radiation-q1",
+       "label": "Leslie's cube (4PH1 2018 Q9)",
+       "type": "written",
+       "marks": 3,
+       "text": "Leslie's cube with four different vertical surfaces is filled with boiling water. Meter readings: shiny black 87, dull black 70, dull silver 61, shiny silver 47. (a) What can you conclude from these results? (b) Which surface emits the most and which the least?",
+       "options": [],
+       "answer": "",
+       "model": "The surface of the object affects how much infrared radiation it emits: black surfaces emit more than silver, and matt surfaces emit more than shiny ones. Most: shiny black. Least: shiny silver.",
+       "points": [
+        {
+         "text": "Surface colour/type affects the amount of radiation emitted",
+         "marks": "1",
+         "keywords": [
+          "surface",
+          "emit",
+          "colour",
+          "color"
+         ]
+        },
+        {
+         "text": "Black emits more than silver",
+         "marks": "1",
+         "keywords": [
+          "black",
+          "silver"
+         ]
+        },
+        {
+         "text": "Shiny black most, shiny silver least",
+         "marks": "1",
+         "keywords": [
+          "shiny black",
+          "shiny silver",
+          "most",
+          "least"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "thermal-radiation-q2",
+       "label": "Braking distance (4PH1 2020 Q4)",
+       "type": "written",
+       "marks": 4,
+       "text": "The speed of a car affects the thinking distance and the braking distance. Discuss other factors that affect the thinking distance and the braking distance.",
+       "options": [],
+       "answer": "",
+       "model": "Thinking distance: tiredness, alcohol or drugs, distractions (phone, music), poor visibility. Braking distance: mass of the car, worn brakes, worn or under-inflated tyres, wet or icy road, downhill slope.",
+       "points": [
+        {
+         "text": "Tiredness or reaction time",
+         "marks": "1",
+         "keywords": [
+          "tired",
+          "reaction",
+          "alcohol",
+          "drug",
+          "distract"
+         ]
+        },
+        {
+         "text": "Brakes/tyres condition",
+         "marks": "1",
+         "keywords": [
+          "brake",
+          "tyre",
+          "tire"
+         ]
+        },
+        {
+         "text": "Road surface wet/icy",
+         "marks": "1",
+         "keywords": [
+          "wet",
+          "ice",
+          "icy",
+          "slippery",
+          "road"
+         ]
+        },
+        {
+         "text": "Mass or downhill",
+         "marks": "1",
+         "keywords": [
+          "mass",
+          "heavy",
+          "downhill",
+          "hill"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electricity",
+   "name": "Electricity",
+   "lessons": [
+    {
+     "id": "electricity-circuits",
+     "title": "Circuit components and Ohm's law",
+     "text": "A series circuit has one loop; current is the same at all points. A thermistor is a resistor whose resistance falls as temperature rises. A voltmeter is connected in parallel across the component it measures. Voltage = current x resistance (V = I R). Resistance = voltage / current. Current is measured in amperes (A), voltage in volts (V), resistance in ohms. A 790 mA current is 0.79 A. For example a lamp across 5.6 V with 0.79 A has resistance R = 5.6 / 0.79 = 7.1 ohms.\n\nWorked questions and answers:\n- A series circuit contains an ammeter, lamp and thermistor. (a) Where is the thermistor drawn? (b) How is a voltmeter connected to measure the voltage across the lamp? The voltmeter reads 5.6 V and the ammeter reads 790 mA. (i) State the equation linking voltage, current and resistance. (ii) Calculate the resistance of the lamp.\n  Answer: Thermistor in series with the rest. Voltmeter in parallel across the lamp. V = I R, so R = V / I = 5.6 / 0.79 = 7.1 ohms.\n",
+     "questions": [
+      {
+       "id": "electricity-circuits-q1",
+       "label": "Series circuit with lamp (4PH1 2020 Q8)",
+       "type": "written",
+       "marks": 7,
+       "text": "A series circuit contains an ammeter, lamp and thermistor. (a) Where is the thermistor drawn? (b) How is a voltmeter connected to measure the voltage across the lamp? The voltmeter reads 5.6 V and the ammeter reads 790 mA. (i) State the equation linking voltage, current and resistance. (ii) Calculate the resistance of the lamp.",
+       "options": [],
+       "answer": "",
+       "model": "Thermistor in series with the rest. Voltmeter in parallel across the lamp. V = I R, so R = V / I = 5.6 / 0.79 = 7.1 ohms.",
+       "points": [
+        {
+         "text": "Thermistor in series",
+         "marks": "1",
+         "keywords": [
+          "series",
+          "thermistor"
+         ]
+        },
+        {
+         "text": "Voltmeter in parallel across lamp",
+         "marks": "1",
+         "keywords": [
+          "parallel",
+          "across"
+         ]
+        },
+        {
+         "text": "V = I R",
+         "marks": "1",
+         "keywords": [
+          "v = i",
+          "v = ir",
+          "voltage",
+          "current",
+          "resistance"
+         ]
+        },
+        {
+         "text": "790 mA = 0.79 A",
+         "marks": "1",
+         "keywords": [
+          "0.79"
+         ]
+        },
+        {
+         "text": "5.6 / 0.79",
+         "marks": "1",
+         "keywords": [
+          "5.6",
+          "0.79"
+         ]
+        },
+        {
+         "text": "7.1 ohms",
+         "marks": "1",
+         "keywords": [
+          "7.1",
+          "7.09",
+          "7.08"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "name": "Pressure",
+   "lessons": [
+    {
+     "id": "pressure-solids",
+     "title": "Pressure in solids and liquids",
+     "text": "Pressure is force per unit area: pressure = force / area (p = F / A), measured in pascals (Pa), where 1 Pa = 1 N/m2. A small area gives a large pressure (a sharp knife, a nail). A large area gives a small pressure (wide snowshoes). In a liquid pressure increases with depth (p = h x density x g) and is the same at the same depth in all directions.\n\nWorked questions and answers:\n- A block of weight 60 N rests on a table on a face of area 0.05 m2. State the equation for pressure and calculate the pressure the block exerts on the table.\n  Answer: pressure = force / area = 60 N / 0.05 m2 = 1200 Pa.\n- Explain why a sharp knife cuts better than a blunt knife when the same force is applied.\n  Answer: The sharp edge has a much smaller area. Since pressure = force / area, the same force gives a much larger pressure on the food, so it cuts.\n",
+     "questions": [
+      {
+       "id": "pressure-solids-q1",
+       "label": "Exam-style: pressure of a block",
+       "type": "written",
+       "marks": 3,
+       "isExamStyle": true,
+       "text": "A block of weight 60 N rests on a table on a face of area 0.05 m2. State the equation for pressure and calculate the pressure the block exerts on the table.",
+       "options": [],
+       "answer": "",
+       "model": "pressure = force / area = 60 N / 0.05 m2 = 1200 Pa.",
+       "points": [
+        {
+         "text": "p = F / A",
+         "marks": "1",
+         "keywords": [
+          "force",
+          "area"
+         ]
+        },
+        {
+         "text": "60 / 0.05",
+         "marks": "1",
+         "keywords": [
+          "60",
+          "0.05"
+         ]
+        },
+        {
+         "text": "1200 Pa",
+         "marks": "1",
+         "keywords": [
+          "1200",
+          "1,200"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "pressure-solids-q2",
+       "label": "Exam-style: sharp knife",
+       "type": "written",
+       "marks": 2,
+       "isExamStyle": true,
+       "text": "Explain why a sharp knife cuts better than a blunt knife when the same force is applied.",
+       "options": [],
+       "answer": "",
+       "model": "The sharp edge has a much smaller area. Since pressure = force / area, the same force gives a much larger pressure on the food, so it cuts.",
+       "points": [
+        {
+         "text": "Sharp edge has a smaller area",
+         "marks": "1",
+         "keywords": [
+          "area",
+          "small"
+         ]
+        },
+        {
+         "text": "Same force gives greater pressure",
+         "marks": "1",
+         "keywords": [
+          "pressure",
+          "greater",
+          "larger"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "states",
+   "name": "States of Matter",
+   "lessons": [
+    {
+     "id": "states-core",
+     "title": "Particles in solids, liquids and gases",
+     "text": "In a solid, particles are packed closely in a regular arrangement and vibrate about fixed positions. In a liquid, particles are close but irregular and can slide past each other. In a gas, particles are far apart, move randomly and quickly. Heating increases the kinetic energy of particles. Melting is a solid changing to a liquid; boiling is liquid to gas; evaporation happens at the surface at any temperature. During a change of state the temperature stays constant because the energy goes to breaking the bonds/forces between particles, not speeding them up. Gas pressure comes from particles colliding with the walls of the container. Increasing temperature increases pressure because particles move faster and hit the walls harder and more often.\n\nWorked questions and answers:\n- While ice is melting the temperature stays at 0 degrees C even though heat is being supplied. Explain why.\n  Answer: The thermal energy goes into overcoming the forces between the particles (breaking the bonds to change state) instead of increasing their kinetic energy, so the temperature does not rise.\n- A sealed can of gas is heated. Explain why the pressure of the gas inside the can increases.\n  Answer: The gas particles gain kinetic energy and move faster, so they collide with the walls more often and with greater force per collision, giving a higher pressure.\n",
+     "questions": [
+      {
+       "id": "states-core-q1",
+       "label": "Exam-style: heating curve",
+       "type": "written",
+       "marks": 2,
+       "isExamStyle": true,
+       "text": "While ice is melting the temperature stays at 0 degrees C even though heat is being supplied. Explain why.",
+       "options": [],
+       "answer": "",
+       "model": "The thermal energy goes into overcoming the forces between the particles (breaking the bonds to change state) instead of increasing their kinetic energy, so the temperature does not rise.",
+       "points": [
+        {
+         "text": "Energy used to break forces/bonds between particles",
+         "marks": "1",
+         "keywords": [
+          "bond",
+          "force",
+          "break",
+          "latent"
+         ]
+        },
+        {
+         "text": "Not raising kinetic energy/temperature",
+         "marks": "1",
+         "keywords": [
+          "kinetic",
+          "not",
+          "instead"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "states-core-q2",
+       "label": "Exam-style: gas pressure",
+       "type": "written",
+       "marks": 2,
+       "isExamStyle": true,
+       "text": "A sealed can of gas is heated. Explain why the pressure of the gas inside the can increases.",
+       "options": [],
+       "answer": "",
+       "model": "The gas particles gain kinetic energy and move faster, so they collide with the walls more often and with greater force per collision, giving a higher pressure.",
+       "points": [
+        {
+         "text": "Particles move faster (gain kinetic energy)",
+         "marks": "1",
+         "keywords": [
+          "faster",
+          "kinetic",
+          "speed"
+         ]
+        },
+        {
+         "text": "Collide with walls more often and harder",
+         "marks": "1",
+         "keywords": [
+          "collide",
+          "wall",
+          "more often",
+          "harder"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
