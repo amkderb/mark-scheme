@@ -153,9 +153,9 @@ fun PracticeScreen(store: Store, ctx: Context, refresh: () -> Unit) {
         }
         Spacer(Modifier.height(8.dp))
         when (mode) {
-            "Grade" -> GradePane(store, refresh)
+            "Grade" -> GradePane(store, ctx, refresh)
             "Cards" -> CardsPane(store, refresh)
-            "Drill" -> DrillPane(store, refresh)
+            "Drill" -> DrillPane(store, ctx, refresh)
             else -> StatsPane(store)
         }
         Spacer(Modifier.height(24.dp))
@@ -234,7 +234,7 @@ fun QuestionAnswerBox(store: Store, ctx: Context, q: Question, refresh: () -> Un
 }
 
 @Composable
-fun GradePane(store: Store, refresh: () -> Unit) {
+fun GradePane(store: Store, ctx: Context, refresh: () -> Unit) {
     var topic by remember { mutableStateOf("") }
     var q by remember { mutableStateOf<Question?>(null) }
     val topics = store.topicNames()
@@ -312,7 +312,7 @@ fun CardsPane(store: Store, refresh: () -> Unit) {
 }
 
 @Composable
-fun DrillPane(store: Store, refresh: () -> Unit) {
+fun DrillPane(store: Store, ctx: Context, refresh: () -> Unit) {
     var endAt by remember { mutableStateOf(0L) }
     var now by remember { mutableStateOf(System.currentTimeMillis()) }
     var questions by remember { mutableStateOf<List<Question>>(emptyList()) }
